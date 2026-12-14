@@ -728,6 +728,32 @@ input:focus {
 .status-info { color: var(--blue); }
 .status-err { color: #f87171; }
 
+.instant-downloads {
+  display: grid;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.download-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: rgba(52, 211, 153, 0.1);
+  border: 1px solid rgba(52, 211, 153, 0.32);
+  color: #f5f5f4;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color 160ms var(--ease-out), background-color 160ms var(--ease-out);
+}
+
+.download-pill:hover {
+  background: rgba(52, 211, 153, 0.18);
+  border-color: #34d399;
+}
+
 /* Services */
 .services-list {
   display: grid;

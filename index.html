@@ -291,6 +291,7 @@
             <span class="arrow">→</span>
           </button>
           <p id="form-status" class="form-status" aria-live="polite"></p>
+          <div id="instant-downloads" class="instant-downloads" hidden></div>
         </form>
       </div>
     </section>
@@ -406,13 +407,22 @@
         });
       });
 
-      // 6. Google Apps Script submission (logs to Email_Subscribers + sends freebie via Gmail)
-      const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxxYGSBIu_jE5Vf7NcPvRwQnlP-JHbZwBeolP9jSX9g5dVEwMeBr4vMy_sSYd3o-WuE/exec"; // Paste your deployed Google Apps Script Web App URL here
+      // 6. Google Apps Script submission (logs to Email_Subscribers + sends email + unlocks direct download)
+      const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxxYGSBIu_jE5Vf7NcPvRwQnlP-JHbZwBeolP9jSX9g5dVEwMeBr4vMy_sSYd3o-WuE/exec";
+      const RESOURCE_FILES = {
+        "Clinic Website Checklist": { label: "Download 5-Section Clinic Website Checklist (PDF)", url: "freebies/clinic-website-checklist.pdf" },
+        "AI Search GEO Guide": { label: "Download AI Search (GEO) Visibility Guide (PDF)", url: "freebies/ai-search-geo-guide.pdf" },
+        "$0 AI Stack Guide": { label: "Download $0 AI Content & Reel Workflow (PDF)", url: "freebies/free-ai-content-stack.pdf" },
+        "Instagram Funnel Checklist": { label: "Download 2026 Instagram Funnel Checklist (PDF)", url: "freebies/instagram-funnel-checklist.pdf" },
+      };
       const form = document.getElementById("lead-form");
       const statusEl = document.getElementById("form-status");
+      const downloadsEl = document.getElementById("instant-downloads");
+
       form.addEventListener("submit", async (e) => {
         e.preventDefault();
         const formData = new FormData(form);
+        const requested = (formData.get("requested_resource") || "").toString().trim();
 
         if (!APPS_SCRIPT_URL) {
           statusEl.textContent = "Almost ready—deploy apps-script-emailer.gs in your Google Sheet and paste the Web App URL into index.html.";
@@ -422,12 +432,22 @@
 
         statusEl.textContent = "Sending...";
         statusEl.className = "form-status";
+        downloadsEl.hidden = true;
+        downloadsEl.innerHTML = "";
+
         try {
           const res = await fetch(APPS_SCRIPT_URL, { method: "POST", body: formData });
           const data = await res.json();
           if (data.success) {
-            statusEl.textContent = "Sent! Check your inbox in a few seconds.";
+            statusEl.textContent = "Sent! Check your inbox (or spam/promotions) — or open your guide directly below:";
             statusEl.className = "form-status status-ok";
+
+            const match = RESOURCE_FILES[requested];
+            const items = match ? [match] : Object.values(RESOURCE_FILES);
+            downloadsEl.innerHTML = items
+              .map((item) => `<a href="${item.url}" target="_blank" rel="noopener" class="download-pill">${item.label} ↗</a>`)
+              .join("");
+            downloadsEl.hidden = false;
             form.reset();
           } else {
             statusEl.textContent = "Something went wrong. Message @scale.with.shashank on Instagram instead.";
