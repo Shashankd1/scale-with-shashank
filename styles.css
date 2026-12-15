@@ -724,6 +724,27 @@ input:focus {
   min-height: 1.2em;
 }
 
+.form-consent {
+  margin: 0;
+  font-size: 0.76rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* Honeypot: invisible to people, bots fill it in */
+.hp-field {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.lead-form button[disabled] {
+  opacity: 0.6;
+  cursor: wait;
+}
+
 .status-ok { color: #34d399; }
 .status-info { color: var(--blue); }
 .status-err { color: #f87171; }

@@ -284,8 +284,16 @@
         <form id="lead-form" class="lead-form">
           <input type="hidden" id="selected-kit" name="requested_resource" value="Weekly Notes + All Freebies" />
 
-          <input type="text" name="name" placeholder="Your name or clinic" required />
-          <input type="email" name="email" placeholder="you@example.com" required />
+          <input type="hidden" id="form-ts" name="form_ts" value="" />
+          <div class="hp-field" aria-hidden="true">
+            <label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
+          </div>
+
+          <input type="text" name="name" placeholder="Your name or clinic" maxlength="80" autocomplete="name" required />
+          <input type="email" name="email" placeholder="you@example.com" maxlength="120" autocomplete="email" required />
+          <p class="form-consent">
+            By signing up, you agree to get this guide plus one email a week from Shashank. Your details are used only for this and never shared or sold. Reply "unsubscribe" anytime to be removed.
+          </p>
           <button type="submit" class="btn btn-primary btn-shine btn-full">
             <span>Send me the resource</span>
             <span class="arrow">→</span>
@@ -418,9 +426,14 @@
       const form = document.getElementById("lead-form");
       const statusEl = document.getElementById("form-status");
       const downloadsEl = document.getElementById("instant-downloads");
+      const tsInput = document.getElementById("form-ts");
+      const submitBtn = form.querySelector('button[type="submit"]');
+      const stampForm = () => { tsInput.value = String(Date.now()); };
+      stampForm();
 
       form.addEventListener("submit", async (e) => {
         e.preventDefault();
+        if (submitBtn.disabled) return;
         const formData = new FormData(form);
         const requested = (formData.get("requested_resource") || "").toString().trim();
 
@@ -434,6 +447,7 @@
         statusEl.className = "form-status";
         downloadsEl.hidden = true;
         downloadsEl.innerHTML = "";
+        submitBtn.disabled = true;
 
         try {
           const res = await fetch(APPS_SCRIPT_URL, { method: "POST", body: formData });
@@ -449,6 +463,9 @@
               .join("");
             downloadsEl.hidden = false;
             form.reset();
+          } else if (data.error === "Invalid email") {
+            statusEl.textContent = "That email doesn't look right. Please check it and try again.";
+            statusEl.className = "form-status status-err";
           } else {
             statusEl.textContent = "Something went wrong. Message @scale.with.shashank on Instagram instead.";
             statusEl.className = "form-status status-err";
@@ -456,6 +473,9 @@
         } catch {
           statusEl.textContent = "Network error. Please try again or DM @scale.with.shashank.";
           statusEl.className = "form-status status-err";
+        } finally {
+          submitBtn.disabled = false;
+          stampForm();
         }
       });
     })();
