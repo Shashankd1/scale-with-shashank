@@ -4,444 +4,543 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Shashank Dalvi — Websites &amp; Instagram Growth for Clinics</title>
-  <meta name="description" content="I build fast, mobile-first websites and Instagram growth systems for healthcare clinics, doctors, and local businesses." />
+  <meta name="description" content="I build mobile booking websites and Instagram content systems for doctors and clinics. Book a free 15-minute audit on WhatsApp." />
+  <meta name="theme-color" content="#121315" />
+  <meta property="og:title" content="Shashank Dalvi — Websites & Instagram for Clinics" />
+  <meta property="og:description" content="Mobile booking websites and Instagram content systems for doctors and clinics. Free 15-minute audit on WhatsApp." />
+  <meta property="og:image" content="https://shashankd1.github.io/scale-with-shashank/img/tricosmet-desktop.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="img/shashank-head.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Ambient Blueprint Grid + Cursor Spotlight -->
-  <div class="ambient-grid" aria-hidden="true"></div>
-  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <div class="page">
-    <header class="topbar">
+  <!-- Reusable icons -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.4h-.01a9.4 9.4 0 0 1-4.79-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.37 9.37 0 0 1-1.44-5c0-5.18 4.22-9.4 9.41-9.4 2.51 0 4.87.98 6.65 2.76a9.34 9.34 0 0 1 2.75 6.65c0 5.18-4.22 9.4-9.4 9.4m8-17.4A11.25 11.25 0 0 0 12.05.7C5.82.7.75 5.77.75 12c0 1.99.52 3.94 1.51 5.65L.65 23.5l5.99-1.57a11.3 11.3 0 0 0 5.4 1.38h.01c6.23 0 11.3-5.07 11.3-11.3 0-3.02-1.17-5.86-3.31-8"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 4v12M6 11l6 6 6-6M5 20h14"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+  </svg>
+
+  <header class="topbar" id="topbar">
+    <div class="wrap topbar-inner">
       <a href="#top" class="identity">
-        <span class="pulse-dot" aria-hidden="true"></span>
-        <span class="mono">@scale.with.shashank</span>
+        <img src="img/shashank-head.jpg" alt="" width="36" height="36" />
+        <span>Shashank Dalvi</span>
       </a>
       <nav class="topnav" aria-label="Primary">
         <a href="#work">Work</a>
+        <a href="#services">Services</a>
         <a href="#freebies">Freebies</a>
-        <a href="#newsletter">Newsletter</a>
       </nav>
-    </header>
+      <a class="btn btn-small btn-outline" href="https://wa.me/917757869881?text=Hi%20Shashank%2C%20I%20came%20from%20your%20website%20and%20would%20like%20a%20free%2015-min%20audit." target="_blank" rel="noopener">
+        <svg class="icon"><use href="#i-wa" /></svg><span>WhatsApp</span>
+      </a>
+    </div>
+  </header>
 
+  <main id="main">
     <!-- Hero -->
-    <section id="top" class="hero">
-      <div class="status-pill enter" style="--delay: 0ms;">
-        <span class="pulse-dot pulse-green" aria-hidden="true"></span>
-        <span class="mono">OPEN FOR 2 CLINIC / SMB PROJECTS</span>
-      </div>
-      <h1 class="enter" style="--delay: 80ms;">
-        Websites and Instagram systems that bring clinics <em>more bookings</em>.
-      </h1>
-      <p class="lead enter" style="--delay: 160ms;">
-        I work with doctors, clinics, and local businesses to replace slow brochure sites with clear mobile booking flows and steady Instagram content.
-      </p>
-      <div class="actions enter" style="--delay: 240ms;">
-        <!-- Replace 91XXXXXXXXXX with your WhatsApp number -->
-        <a
-          href="https://wa.me/917757869881?text=Hi%20Shashank%2C%20I%20came%20from%20your%20Instagram%20and%20would%20like%20a%20free%20website%20or%20IG%20audit."
-          target="_blank"
-          rel="noopener"
-          class="btn btn-primary btn-shine"
-        >
-          <span>Book a 15-min audit on WhatsApp</span>
-          <span class="arrow">→</span>
-        </a>
-        <a href="#freebies" class="btn btn-ghost">
-          <span>Browse free checklists</span>
-        </a>
-      </div>
-
-      <!-- Continuous Stack Ticker -->
-      <div class="ticker-wrap enter" style="--delay: 320ms;" aria-label="Tools and capabilities">
-        <div class="ticker">
-          <span>Mobile-First Clinic Websites</span>
-          <span>•</span>
-          <span>WhatsApp Booking Funnels</span>
-          <span>•</span>
-          <span>Remotion + FFmpeg Reels</span>
-          <span>•</span>
-          <span>AI Search (GEO)</span>
-          <span>•</span>
-          <span>Meta Graph API Automation</span>
-          <span>•</span>
-          <span>Mobile-First Clinic Websites</span>
-          <span>•</span>
-          <span>WhatsApp Booking Funnels</span>
-          <span>•</span>
-          <span>Remotion + FFmpeg Reels</span>
-          <span>•</span>
-          <span>AI Search (GEO)</span>
-          <span>•</span>
-          <span>Meta Graph API Automation</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Featured Work: Dr. Tricosmet -->
-    <section id="work" class="section reveal">
-      <div class="section-label mono">01 / CLIENT CASE STUDY</div>
-      <div class="case-layout">
-        <div class="case-copy">
-          <h2>Dr. Tricosmet Aesthetic Clinic</h2>
-          <p class="muted">
-            Dr. Sakshi Mantri needed a digital presence in Pune that felt clinical and calm rather than pushy. I built the website and structured the Instagram content system around patient education and direct WhatsApp inquiries.
-          </p>
-          <dl class="facts">
-            <div>
-              <dt class="mono">WHAT CHANGED</dt>
-              <dd>Replaced generic clinic templates with a navy-and-gold visual system and clear treatment pages.</dd>
-            </div>
-            <div>
-              <dt class="mono">BOOKING FLOW</dt>
-              <dd>Put mobile WhatsApp booking and clinic timings where patients can tap within seconds.</dd>
-            </div>
-            <div>
-              <dt class="mono">INSTAGRAM</dt>
-              <dd>NMC-safe educational Reels and carousels covering skin, hair, and pre-bridal care.</dd>
-            </div>
-          </dl>
-          <div class="inline-links">
-            <a href="https://drtricosmet.in" target="_blank" rel="noopener" class="underline-link">drtricosmet.in ↗</a>
-            <a href="https://instagram.com/dr.tricosmet" target="_blank" rel="noopener" class="underline-link">@dr.tricosmet ↗</a>
-          </div>
-        </div>
-
-        <!-- Interactive Browser Preview Frame -->
-        <div class="preview-frame" aria-label="Dr. Tricosmet interactive case study preview">
-          <div class="browser-bar">
-            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
-            <span class="url mono">drtricosmet.in</span>
-            <div class="mock-tabs" role="tablist" aria-label="Preview views">
-              <button type="button" class="mock-tab is-active" data-tab="site" role="tab" aria-selected="true">Site</button>
-              <button type="button" class="mock-tab" data-tab="flow" role="tab" aria-selected="false">Flow</button>
-              <button type="button" class="mock-tab" data-tab="ig" role="tab" aria-selected="false">IG</button>
-            </div>
-          </div>
-
-          <!-- Tab 1: Website Hero -->
-          <div class="tricosmet-mock mock-panel is-active" data-panel="site">
-            <div class="tm-nav">
-              <span class="tm-brand">DR. TRICOSMET</span>
-              <span class="tm-pill">Book Consult</span>
-            </div>
-            <div class="tm-hero">
-              <span class="tm-eyebrow">AESTHETIC CLINIC · PUNE</span>
-              <h3>Care that starts with listening.</h3>
-              <p>Skin &amp; hair consultations by Dr. Sakshi Mantri (BDS, Cosmetology &amp; Trichology). 300+ patients treated.</p>
-              <div class="tm-cta-group">
-                <span class="tm-btn-gold">WhatsApp Appointment</span>
-                <span class="tm-btn-line">View Treatments</span>
-              </div>
-            </div>
-            <div class="tm-strip">
-              <div><strong class="counter" data-target="300" data-suffix="+">300+</strong><span>Patients</span></div>
-              <div><strong>Tue–Sun</strong><span>12–6 PM</span></div>
-              <div><strong>Mundhwa</strong><span>Pune</span></div>
-            </div>
-          </div>
-
-          <!-- Tab 2: WhatsApp Booking Flow -->
-          <div class="tricosmet-mock mock-panel" data-panel="flow">
-            <span class="tm-eyebrow">CONVERSION ARCHITECTURE</span>
-            <h3 style="margin-bottom: 14px;">3-tap patient booking</h3>
-            <div class="flow-steps">
-              <div class="flow-step">
-                <span class="flow-num mono">01</span>
-                <div>
-                  <strong>Landing / Reel Click</strong>
-                  <span>Patient lands on treatment-specific section</span>
-                </div>
-              </div>
-              <div class="flow-step">
-                <span class="flow-num mono">02</span>
-                <div>
-                  <strong>1-Tap WhatsApp CTA</strong>
-                  <span>Pre-filled inquiry message opens in 1s</span>
-                </div>
-              </div>
-              <div class="flow-step">
-                <span class="flow-num mono">03</span>
-                <div>
-                  <strong>Slot Confirmed</strong>
-                  <span>No multi-page forms or login walls</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Tab 3: IG Content System -->
-          <div class="tricosmet-mock mock-panel" data-panel="ig">
-            <span class="tm-eyebrow">INSTAGRAM ENGINE · @DR.TRICOSMET</span>
-            <h3 style="margin-bottom: 14px;">NMC-safe education</h3>
-            <div class="flow-steps">
-              <div class="flow-step">
-                <span class="flow-num mono">R1</span>
-                <div>
-                  <strong>Myth-Busting Reels</strong>
-                  <span>Dandruff vs. dry scalp, sunscreen &amp; acne</span>
-                </div>
-              </div>
-              <div class="flow-step">
-                <span class="flow-num mono">C1</span>
-                <div>
-                  <strong>Bridal Prep Timelines</strong>
-                  <span>4 / 2 / 1-week skin &amp; hair checklists</span>
-                </div>
-              </div>
-              <div class="flow-step">
-                <span class="flow-num mono">Q1</span>
-                <div>
-                  <strong>Consultation-First CTAs</strong>
-                  <span>Zero exaggerated claims, steady trust</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- DM Keyword Freebies -->
-    <section id="freebies" class="section reveal">
-      <div class="section-label mono">02 / FREE RESOURCES</div>
-      <div class="section-intro">
-        <h2>Checklists and workflows</h2>
-        <p class="muted">If you messaged me a keyword on Instagram, pick the matching guide below.</p>
-      </div>
-
-      <div class="resource-list">
-        <article class="resource-row reveal-item" data-kit="checklist">
-          <div class="resource-meta">
-            <span class="mono kw">KEYWORD: CHECKLIST</span>
-            <h3>2026 Instagram Marketing Funnel Checklist</h3>
-            <p class="muted">How to map Reels, carousels, and Stories from first view to a DM inquiry.</p>
-          </div>
-          <a
-            href="freebies/instagram-funnel-checklist.pdf"
-            target="_blank"
-            rel="noopener"
-            class="btn btn-sm btn-ghost"
-          >
-            <span>Open PDF</span>
-            <span class="arrow">↗</span>
+    <section id="top" class="hero wrap">
+      <div class="hero-copy">
+        <p class="availability enter" style="--d:0">
+          <span class="live-dot" aria-hidden="true"></span>
+          Taking 2 new clinic projects
+        </p>
+        <h1 class="enter" style="--d:1">
+          Clinic websites and Instagram that fill your <span class="hl">appointment book.</span>
+        </h1>
+        <p class="lead enter" style="--d:2">
+          I'm Shashank. I build mobile booking sites and Instagram content systems for doctors and clinics. One person, both halves, so your Reels and your website finally work together.
+        </p>
+        <div class="actions enter" style="--d:3">
+          <a id="hero-cta" class="btn btn-primary" data-say="That's the one. 15 minutes, free, on WhatsApp."
+             href="https://wa.me/917757869881?text=Hi%20Shashank%2C%20I%20came%20from%20your%20Instagram%20and%20would%20like%20a%20free%20website%20or%20IG%20audit."
+             target="_blank" rel="noopener">
+            <svg class="icon"><use href="#i-wa" /></svg>
+            <span>Book a free 15-min audit</span>
           </a>
-        </article>
+          <a class="btn btn-ghost" href="#work" data-say="Real clinic, real site. Go have a look.">
+            <span>See the clinic I built</span>
+            <svg class="icon icon-move"><use href="#i-arrow" /></svg>
+          </a>
+        </div>
+        <p class="latest enter" style="--d:4">
+          Latest build:
+          <a class="link" href="https://drtricosmet.in" target="_blank" rel="noopener">Dr. Tricosmet Aesthetic Clinic, Pune</a>
+        </p>
+      </div>
 
-        <article class="resource-row reveal-item" data-kit="audit">
-          <div class="resource-meta">
-            <span class="mono kw">KEYWORD: AUDIT</span>
+      <div class="hero-visual enter" style="--d:2">
+      <div class="hero-stage" id="stage">
+        <div class="stage-disc" aria-hidden="true"></div>
+        <div class="stage-ring" aria-hidden="true"></div>
+        <p class="bubble" id="hero-bubble" aria-live="polite">Hi doc! Let's get your phone ringing.</p>
+        <img class="stage-char" id="stage-char" src="img/shashank-wave.png" width="329" height="455" alt="Illustrated Shashank waving hello" />
+      </div>
+      <ul class="stage-tags" aria-label="What I work on">
+          <li data-say="Booking in one tap. No forms, no login.">Mobile booking sites</li>
+          <li data-say="Reels and carousels that bring DMs, not just views.">Instagram systems</li>
+          <li data-say="So ChatGPT and Google recommend your clinic.">AI search (GEO)</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Case study -->
+    <section id="work" class="section wrap" data-guide="This is a real clinic site I built. Scroll it inside the phone.">
+      <div class="section-head">
+        <h2>Dr. Tricosmet Aesthetic Clinic</h2>
+        <p class="muted">
+          Dr. Sakshi Mantri needed her Pune clinic to feel clinical and calm online, not pushy. I built the website and the Instagram content system around patient education and direct WhatsApp bookings.
+        </p>
+      </div>
+
+      <div class="case">
+        <div class="case-visual">
+          <figure class="browser">
+            <div class="browser-bar" aria-hidden="true">
+              <span class="dots"><i></i><i></i><i></i></span>
+              <span class="url">drtricosmet.in</span>
+            </div>
+            <a href="https://drtricosmet.in" target="_blank" rel="noopener" class="browser-shot" aria-label="Open drtricosmet.in in a new tab">
+              <img src="img/tricosmet-desktop.jpg" width="1440" height="900" alt="Dr. Tricosmet website homepage on desktop: 'Where skin confidence meets expert care' with Book a consultation button" loading="lazy" />
+            </a>
+          </figure>
+
+          <div class="phone" id="phone">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <div class="phone-screen" id="phone-screen" tabindex="0" aria-label="Scrollable mobile screenshot of drtricosmet.in">
+              <img src="img/tricosmet-mobile.jpg" width="600" height="10515" alt="Full mobile page of drtricosmet.in: hero, treatments, doctor profile, process, FAQ and booking section" loading="lazy" />
+            </div>
+            <div class="phone-progress" aria-hidden="true"><span id="phone-bar"></span></div>
+            <p class="phone-hint" id="phone-hint" aria-hidden="true">Scroll me</p>
+          </div>
+        </div>
+
+        <ol class="case-points">
+          <li>
+            <h3>A calm, clinical look</h3>
+            <p>Swapped generic clinic templates for a navy-and-gold system and clear treatment pages for acne, pigmentation, hair fall and more.</p>
+          </li>
+          <li>
+            <h3>Booking in one tap</h3>
+            <p>WhatsApp booking and clinic timings sit where a patient's thumb already is. No multi-page forms, no login walls.</p>
+          </li>
+          <li>
+            <h3>Instagram that stays NMC-safe</h3>
+            <p>Educational Reels and carousels on skin, hair and pre-bridal care. Consultation-first calls to action, zero exaggerated claims.</p>
+          </li>
+          <li class="case-links">
+            <a class="btn btn-ghost btn-small" href="https://drtricosmet.in" target="_blank" rel="noopener"><span>Visit the site</span><svg class="icon icon-move"><use href="#i-out" /></svg></a>
+            <a class="btn btn-ghost btn-small" href="https://instagram.com/dr.tricosmet" target="_blank" rel="noopener"><svg class="icon"><use href="#i-ig" /></svg><span>@dr.tricosmet</span></a>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section wrap" data-guide="Most clinics start with the website. Tap one to see what's in it.">
+      <div class="section-head">
+        <h2>What I build for clinics</h2>
+        <p class="muted">Three pieces that feed each other. Take one, or let them run as a system.</p>
+      </div>
+
+      <div class="services">
+        <details class="service" open>
+          <summary>
+            <span class="service-title">Booking websites</span>
+            <span class="service-short">Fast, mobile-first, WhatsApp built in</span>
+            <span class="service-toggle" aria-hidden="true"><svg class="icon"><use href="#i-plus" /></svg></span>
+          </summary>
+          <div class="service-body">
+            <p>Built around how patients actually book: on a phone, from Instagram, in under a minute.</p>
+            <ul class="ticks">
+              <li><svg class="icon"><use href="#i-check" /></svg>One-tap WhatsApp booking with a pre-filled message</li>
+              <li><svg class="icon"><use href="#i-check" /></svg>Treatment pages patients can understand</li>
+              <li><svg class="icon"><use href="#i-check" /></svg>Timings, location and reviews above the fold</li>
+            </ul>
+          </div>
+        </details>
+        <details class="service">
+          <summary>
+            <span class="service-title">Instagram systems</span>
+            <span class="service-short">Reels and carousels that bring DMs</span>
+            <span class="service-toggle" aria-hidden="true"><svg class="icon"><use href="#i-plus" /></svg></span>
+          </summary>
+          <div class="service-body">
+            <p>Content strategy, Reels and carousels designed to start conversations, not collect empty views.</p>
+            <ul class="ticks">
+              <li><svg class="icon"><use href="#i-check" /></svg>Patient-education content that stays NMC-safe</li>
+              <li><svg class="icon"><use href="#i-check" /></svg>DM keywords that route people to the right page</li>
+              <li><svg class="icon"><use href="#i-check" /></svg>Animated and edited Reels, produced in-house</li>
+            </ul>
+          </div>
+        </details>
+        <details class="service">
+          <summary>
+            <span class="service-title">Local SEO &amp; AI search</span>
+            <span class="service-short">Get found on Google and in ChatGPT</span>
+            <span class="service-toggle" aria-hidden="true"><svg class="icon"><use href="#i-plus" /></svg></span>
+          </summary>
+          <div class="service-body">
+            <p>When a patient asks Google or an AI assistant for a clinic near them, yours should be the answer.</p>
+            <ul class="ticks">
+              <li><svg class="icon"><use href="#i-check" /></svg>Google Business Profile set up and kept fresh</li>
+              <li><svg class="icon"><use href="#i-check" /></svg>Site copy structured for AI search (GEO)</li>
+              <li><svg class="icon"><use href="#i-check" /></svg>A review routine that builds trust over time</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Audit -->
+    <section id="audit" class="section wrap" data-guide="15 minutes. No slides. Just your site and real fixes.">
+      <div class="audit">
+        <div class="audit-copy">
+          <h2>The free <span class="nowrap">15-minute</span> audit</h2>
+          <p class="muted">Message me on WhatsApp. We look at your clinic together and you leave with fixes you can use, whether we work together or not.</p>
+          <ol class="steps">
+            <li><strong>Context.</strong> You tell me about your clinic and who you want more of.</li>
+            <li><strong>Live audit.</strong> We go through your mobile site, Instagram and Google profile.</li>
+            <li><strong>Your fixes.</strong> You get 2 to 3 practical changes. If you want help, we talk about it.</li>
+          </ol>
+          <a class="btn btn-primary" href="https://wa.me/917757869881?text=Hi%20Shashank%2C%20I%27d%20like%20the%20free%2015-min%20audit%20for%20my%20clinic." target="_blank" rel="noopener">
+            <svg class="icon"><use href="#i-wa" /></svg><span>Start the chat</span>
+          </a>
+        </div>
+
+        <div class="chat" id="chat" aria-label="Example WhatsApp conversation">
+          <div class="chat-head">
+            <img src="img/shashank-head.jpg" alt="" width="40" height="40" />
+            <div><strong>Shashank Dalvi</strong><span id="chat-status">online</span></div>
+          </div>
+          <div class="chat-body">
+            <p class="msg out">Hi Shashank, I came from your Instagram and would like a free audit.</p>
+            <p class="msg in">Hi doctor! Happy to. Send me your website and Instagram handle.</p>
+            <p class="msg out">drmyclinic.in and @drmyclinic</p>
+            <p class="msg in">Got it. Does Thursday at 5 work for a quick <span class="nowrap">15-min</span> call?</p>
+            <p class="msg typing" aria-hidden="true"><i></i><i></i><i></i></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Freebies -->
+    <section id="freebies" class="section wrap" data-guide="Sent me a keyword on Instagram? Your guide is right here.">
+      <div class="section-head">
+        <h2>Free checklists</h2>
+        <p class="muted">Messaged me a keyword on Instagram? Find it below. Every guide is free.</p>
+      </div>
+
+      <div class="freebies">
+        <article class="freebie" data-kit="audit">
+          <span class="kw">AUDIT</span>
+          <div class="freebie-text">
             <h3>5-Section Clinic Website Checklist</h3>
-            <p class="muted">The mobile layout fixes that stop patients from leaving before they book.</p>
+            <p>The mobile layout fixes that stop patients from leaving before they book.</p>
           </div>
-          <a href="#newsletter" class="btn btn-sm btn-ghost" data-select-kit="Clinic Website Checklist">
-            <span>Send by email</span>
-            <span class="arrow">↓</span>
-          </a>
+          <a href="#signup" class="btn btn-ghost btn-small" data-select-kit="Clinic Website Checklist"><span>Email it to me</span><svg class="icon"><use href="#i-down" /></svg></a>
         </article>
-
-        <article class="resource-row reveal-item" data-kit="geo">
-          <div class="resource-meta">
-            <span class="mono kw">KEYWORD: GEO</span>
+        <article class="freebie" data-kit="geo">
+          <span class="kw">GEO</span>
+          <div class="freebie-text">
             <h3>AI Search Visibility Guide for Clinics</h3>
-            <p class="muted">Practical steps to show up when patients ask ChatGPT or Google AI for local clinics.</p>
+            <p>Practical steps to show up when patients ask ChatGPT or Google AI for a local clinic.</p>
           </div>
-          <a href="#newsletter" class="btn btn-sm btn-ghost" data-select-kit="AI Search GEO Guide">
-            <span>Send by email</span>
-            <span class="arrow">↓</span>
-          </a>
+          <a href="#signup" class="btn btn-ghost btn-small" data-select-kit="AI Search GEO Guide"><span>Email it to me</span><svg class="icon"><use href="#i-down" /></svg></a>
         </article>
-
-        <article class="resource-row reveal-item" data-kit="tools">
-          <div class="resource-meta">
-            <span class="mono kw">KEYWORD: TOOLS</span>
-            <h3>$0 AI Content &amp; Reel Workflow</h3>
-            <p class="muted">The exact free stack I run using Antigravity, Claude, Remotion, FFmpeg, and the Meta API.</p>
+        <article class="freebie" data-kit="checklist">
+          <span class="kw">CHECKLIST</span>
+          <div class="freebie-text">
+            <h3>2026 Instagram Marketing Funnel Checklist</h3>
+            <p>How to map Reels, carousels and Stories from first view to a DM enquiry.</p>
           </div>
-          <a href="#newsletter" class="btn btn-sm btn-ghost" data-select-kit="$0 AI Stack Guide">
-            <span>Send by email</span>
-            <span class="arrow">↓</span>
-          </a>
+          <a href="#signup" class="btn btn-ghost btn-small" data-select-kit="Instagram Funnel Checklist"><span>Email it to me</span><svg class="icon"><use href="#i-down" /></svg></a>
+        </article>
+        <article class="freebie" data-kit="tools">
+          <span class="kw">TOOLS</span>
+          <div class="freebie-text">
+            <h3>$0 AI Content &amp; Reel Workflow</h3>
+            <p>The free stack I run: Claude, Remotion, FFmpeg and the Meta API.</p>
+          </div>
+          <a href="#signup" class="btn btn-ghost btn-small" data-select-kit="$0 AI Stack Guide"><span>Email it to me</span><svg class="icon"><use href="#i-down" /></svg></a>
         </article>
       </div>
     </section>
 
-    <!-- Newsletter / Lead Capture -->
-    <section id="newsletter" class="section reveal">
-      <div class="newsletter-box">
-        <div>
-          <span class="section-label mono">03 / WEEKLY NOTES</span>
-          <h2>Get the freebies and one practical breakdown a week</h2>
-          <p class="muted">
-            Website teardowns, clinic marketing notes, and AI workflows I actually use on client projects. Unsubscribe anytime.
-          </p>
+    <!-- Signup -->
+    <section id="signup" class="section wrap" data-guide="One useful email a week. That's it.">
+      <div class="signup">
+        <div class="signup-copy">
+          <h2>Get it in your inbox</h2>
+          <p class="muted">The guide you pick, plus one short breakdown a week: website teardowns, clinic marketing notes and AI workflows I use on real projects.</p>
         </div>
 
-        <form id="lead-form" class="lead-form">
+        <form id="lead-form" class="lead-form" novalidate>
           <input type="hidden" id="selected-kit" name="requested_resource" value="Weekly Notes + All Freebies" />
-
           <input type="hidden" id="form-ts" name="form_ts" value="" />
           <div class="hp-field" aria-hidden="true">
             <label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off" /></label>
           </div>
 
-          <input type="text" name="name" placeholder="Your name or clinic" maxlength="80" autocomplete="name" required />
-          <input type="email" name="email" placeholder="you@example.com" maxlength="120" autocomplete="email" required />
+          <div class="kit-pick" role="group" aria-label="Which guide do you want?">
+            <span class="kit-label">Send me</span>
+            <div class="kit-options" id="kit-options">
+              <button type="button" class="kit-opt is-on" data-kit-value="Weekly Notes + All Freebies">All 4 guides</button>
+              <button type="button" class="kit-opt" data-kit-value="Clinic Website Checklist">Website checklist</button>
+              <button type="button" class="kit-opt" data-kit-value="AI Search GEO Guide">AI search guide</button>
+              <button type="button" class="kit-opt" data-kit-value="Instagram Funnel Checklist">Funnel checklist</button>
+              <button type="button" class="kit-opt" data-kit-value="$0 AI Stack Guide">$0 AI stack</button>
+            </div>
+          </div>
+
+          <label class="field">
+            <span>Your name or clinic</span>
+            <input type="text" name="name" maxlength="80" autocomplete="name" required />
+          </label>
+          <label class="field">
+            <span>Email</span>
+            <input type="email" name="email" maxlength="120" autocomplete="email" inputmode="email" required />
+          </label>
+          <p class="field-error" id="field-error" role="alert"></p>
+
+          <button type="submit" class="btn btn-primary btn-full">
+            <span>Send me the guide</span>
+            <svg class="icon icon-move"><use href="#i-arrow" /></svg>
+          </button>
           <p class="form-consent">
             By signing up, you agree to get this guide plus one email a week from Shashank. Your details are used only for this and never shared or sold. Reply "unsubscribe" anytime to be removed.
           </p>
-          <button type="submit" class="btn btn-primary btn-shine btn-full">
-            <span>Send me the resource</span>
-            <span class="arrow">→</span>
-          </button>
           <p id="form-status" class="form-status" aria-live="polite"></p>
           <div id="instant-downloads" class="instant-downloads" hidden></div>
         </form>
       </div>
     </section>
+  </main>
 
-    <!-- What I Do -->
-    <section class="section reveal">
-      <div class="section-label mono">04 / HOW WE CAN WORK TOGETHER</div>
-      <div class="services-list">
-        <div class="service-item">
-          <span class="service-num mono">01</span>
-          <h3>Conversion Websites</h3>
-          <p class="muted">Fast, mobile-first sites built around WhatsApp bookings, local trust, and clear treatment pages.</p>
-        </div>
-        <div class="service-item">
-          <span class="service-num mono">02</span>
-          <h3>Instagram Growth Systems</h3>
-          <p class="muted">Content strategy, faceless Reels, and carousels designed to bring inbound DMs rather than empty views.</p>
-        </div>
-        <div class="service-item">
-          <span class="service-num mono">03</span>
-          <h3>Local SEO &amp; AI Search</h3>
-          <p class="muted">Google Business Profile and structured site copy so local patients find your clinic first.</p>
-        </div>
+  <footer class="footer wrap">
+    <div class="footer-id">
+      <img src="img/shashank-head.jpg" alt="" width="44" height="44" />
+      <div>
+        <strong>Shashank Dalvi</strong>
+        <span>Websites &amp; Instagram growth for clinics · Pune</span>
       </div>
-    </section>
+    </div>
+    <div class="footer-links">
+      <a class="link" href="https://instagram.com/scale.with.shashank" target="_blank" rel="noopener">@scale.with.shashank</a>
+      <a class="link" href="https://wa.me/917757869881" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </footer>
 
-    <footer class="footer">
-      <span class="muted">Shashank Dalvi · Pune</span>
-      <a href="https://instagram.com/scale.with.shashank" target="_blank" rel="noopener" class="underline-link">@scale.with.shashank</a>
-    </footer>
-  </div>
+  <!-- Character guide: floating on desktop, bottom bar on phones -->
+  <aside class="guide" id="guide" aria-label="Quick contact">
+    <img src="img/shashank-head.jpg" alt="" width="44" height="44" />
+    <p class="guide-text" id="guide-text">Questions? I reply on WhatsApp.</p>
+    <a class="btn btn-primary btn-small" href="https://wa.me/917757869881?text=Hi%20Shashank%2C%20I%20came%20from%20your%20website%20and%20would%20like%20a%20free%2015-min%20audit." target="_blank" rel="noopener">
+      <svg class="icon"><use href="#i-wa" /></svg><span>Chat</span>
+    </a>
+    <button type="button" class="guide-close" id="guide-close" aria-label="Hide this">
+      <svg class="icon"><use href="#i-close" /></svg>
+    </button>
+  </aside>
 
   <script>
     (function () {
-      // 1. Subtle cursor spotlight
-      const glow = document.getElementById("cursor-glow");
-      if (glow && window.matchMedia("(pointer: fine)").matches) {
+      const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const finePointer = window.matchMedia("(pointer: fine)").matches;
+
+      // Topbar border once scrolled
+      const topbar = document.getElementById("topbar");
+      const onScroll = () => topbar.classList.toggle("is-scrolled", window.scrollY > 8);
+      onScroll();
+      window.addEventListener("scroll", onScroll, { passive: true });
+
+      // Hero character: speech bubble reacts to what you point at
+      const bubble = document.getElementById("hero-bubble");
+      const defaultLine = bubble.textContent;
+      let bubbleTimer;
+      const say = (text) => {
+        if (bubble.textContent === text) return;
+        bubble.classList.remove("pop");
+        void bubble.offsetWidth;
+        bubble.textContent = text;
+        bubble.classList.add("pop");
+      };
+      document.querySelectorAll(".hero [data-say]").forEach((el) => {
+        const show = () => { clearTimeout(bubbleTimer); say(el.dataset.say); };
+        const reset = () => { bubbleTimer = setTimeout(() => say(defaultLine), 1400); };
+        el.addEventListener("pointerenter", show);
+        el.addEventListener("focus", show);
+        el.addEventListener("click", show);
+        el.addEventListener("pointerleave", reset);
+        el.addEventListener("blur", reset);
+      });
+
+      // Hero character: leans gently toward the pointer
+      const stage = document.getElementById("stage");
+      const char = document.getElementById("stage-char");
+      if (finePointer && !reduced) {
         window.addEventListener("pointermove", (e) => {
-          glow.style.setProperty("--mx", e.clientX + "px");
-          glow.style.setProperty("--my", e.clientY + "px");
-          glow.style.opacity = "1";
+          const r = stage.getBoundingClientRect();
+          const x = (e.clientX - (r.left + r.width / 2)) / window.innerWidth;
+          const y = (e.clientY - (r.top + r.height / 2)) / window.innerHeight;
+          char.style.setProperty("--px", (x * 18).toFixed(1) + "px");
+          char.style.setProperty("--py", (y * 10).toFixed(1) + "px");
+          stage.style.setProperty("--rx", (x * -26).toFixed(1) + "px");
         }, { passive: true });
       }
 
-      // 2. Interactive case study preview tabs
-      document.querySelectorAll(".mock-tab").forEach((tab) => {
-        tab.addEventListener("click", () => {
-          const target = tab.getAttribute("data-tab");
-          document.querySelectorAll(".mock-tab").forEach((t) => {
-            t.classList.remove("is-active");
-            t.setAttribute("aria-selected", "false");
-          });
-          document.querySelectorAll(".mock-panel").forEach((p) => p.classList.remove("is-active"));
-          tab.classList.add("is-active");
-          tab.setAttribute("aria-selected", "true");
-          const panel = document.querySelector(`.mock-panel[data-panel="${target}"]`);
-          if (panel) panel.classList.add("is-active");
-        });
-      });
+      // Phone: scroll progress + hint
+      const screen = document.getElementById("phone-screen");
+      const bar = document.getElementById("phone-bar");
+      const hint = document.getElementById("phone-hint");
+      screen.addEventListener("scroll", () => {
+        const max = screen.scrollHeight - screen.clientHeight;
+        bar.style.transform = `scaleX(${max > 0 ? screen.scrollTop / max : 0})`;
+        hint.classList.add("is-gone");
+      }, { passive: true });
 
-      // 3. Scroll reveal + counter animation
-      const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      const revealEls = document.querySelectorAll(".reveal, .reveal-item");
-      if (prefersReduced || !("IntersectionObserver" in window)) {
-        revealEls.forEach((el) => el.classList.add("is-visible"));
+      // Chat: messages appear once, the first time it comes into view
+      const chat = document.getElementById("chat");
+      const showChat = () => chat.classList.add("is-playing");
+      if (reduced || !("IntersectionObserver" in window)) {
+        chat.classList.add("is-static");
       } else {
-        const io = new IntersectionObserver((entries) => {
-          entries.forEach((entry) => {
-            if (!entry.isIntersecting) return;
-            entry.target.classList.add("is-visible");
-            entry.target.querySelectorAll(".counter").forEach((el) => {
-              if (el.dataset.done) return;
-              el.dataset.done = "1";
-              const target = parseInt(el.dataset.target || "0", 10);
-              const suffix = el.dataset.suffix || "";
-              const start = performance.now();
-              const dur = 700;
-              function tick(now) {
-                const p = Math.min((now - start) / dur, 1);
-                const eased = 1 - Math.pow(1 - p, 3);
-                el.textContent = Math.round(target * eased) + suffix;
-                if (p < 1) requestAnimationFrame(tick);
-              }
-              requestAnimationFrame(tick);
-            });
-            io.unobserve(entry.target);
-          });
-        }, { threshold: 0.12 });
-        revealEls.forEach((el, idx) => {
-          if (el.classList.contains("reveal-item")) {
-            el.style.transitionDelay = (idx % 4) * 55 + "ms";
-          }
-          io.observe(el);
-        });
+        const chatIO = new IntersectionObserver((entries) => {
+          if (entries.some((en) => en.isIntersecting)) { showChat(); chatIO.disconnect(); }
+        }, { threshold: 0.45 });
+        chatIO.observe(chat);
       }
 
-      // 4. URL ?kit= highlight
-      const params = new URLSearchParams(window.location.search);
-      const kit = params.get("kit");
-      if (kit) {
-        const row = document.querySelector(`[data-kit="${kit.toLowerCase()}"]`);
+      // Guide: appears after the hero, its line follows the section you are in
+      const guide = document.getElementById("guide");
+      const guideText = document.getElementById("guide-text");
+      let guideClosed = false;
+      document.getElementById("guide-close").addEventListener("click", () => {
+        guideClosed = true;
+        guide.classList.remove("is-on");
+      });
+      const heroCta = document.getElementById("hero-cta");
+      let heroVisible = true;
+      let formFocused = false;
+      const updateGuide = () => {
+        guide.classList.toggle("is-on", !guideClosed && !heroVisible && !formFocused);
+      };
+      if ("IntersectionObserver" in window) {
+        new IntersectionObserver((entries) => {
+          heroVisible = entries[0].isIntersecting;
+          updateGuide();
+        }).observe(heroCta);
+        const sectionIO = new IntersectionObserver((entries) => {
+          entries.forEach((en) => {
+            if (!en.isIntersecting) return;
+            const line = en.target.dataset.guide;
+            if (line && guideText.textContent !== line) {
+              guideText.classList.remove("swap");
+              void guideText.offsetWidth;
+              guideText.textContent = line;
+              guideText.classList.add("swap");
+            }
+          });
+        }, { rootMargin: "-45% 0px -45% 0px" });
+        document.querySelectorAll("[data-guide]").forEach((s) => sectionIO.observe(s));
+      }
+
+      // Services: only one open at a time
+      const services = document.querySelectorAll(".service");
+      services.forEach((d) => d.addEventListener("toggle", () => {
+        if (d.open) services.forEach((o) => { if (o !== d) o.open = false; });
+      }));
+
+      // Freebie picker shared by the list and the form
+      const kitInput = document.getElementById("selected-kit");
+      const kitButtons = document.querySelectorAll(".kit-opt");
+      const pickKit = (value) => {
+        kitInput.value = value;
+        kitButtons.forEach((b) => {
+          const on = b.dataset.kitValue === value;
+          b.classList.toggle("is-on", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+      };
+      kitButtons.forEach((b) => b.addEventListener("click", () => pickKit(b.dataset.kitValue)));
+      document.querySelectorAll("[data-select-kit]").forEach((btn) => {
+        btn.addEventListener("click", () => pickKit(btn.getAttribute("data-select-kit")));
+      });
+      pickKit(kitInput.value);
+
+      // ?kit= deep links from Instagram DMs
+      const KIT_MAP = {
+        audit: "Clinic Website Checklist",
+        geo: "AI Search GEO Guide",
+        checklist: "Instagram Funnel Checklist",
+        tools: "$0 AI Stack Guide",
+      };
+      const kit = (new URLSearchParams(window.location.search).get("kit") || "").toLowerCase();
+      if (KIT_MAP[kit]) {
+        const row = document.querySelector(`.freebie[data-kit="${kit}"]`);
+        pickKit(KIT_MAP[kit]);
         if (row) {
-          row.classList.add("is-highlighted", "is-visible");
-          row.scrollIntoView({ behavior: "smooth", block: "center" });
+          row.classList.add("is-highlighted");
+          setTimeout(() => row.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "center" }), 300);
         }
       }
 
-      // 5. Pre-fill requested resource
-      document.querySelectorAll("[data-select-kit]").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          const kitInput = document.getElementById("selected-kit");
-          if (kitInput) kitInput.value = btn.getAttribute("data-select-kit");
-        });
-      });
-
-      // 6. Google Apps Script submission (logs to Email_Subscribers + sends email + unlocks direct download)
+      // Form submission (Apps Script logs to Email_Subscribers, sends the email, page unlocks downloads)
       const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxxYGSBIu_jE5Vf7NcPvRwQnlP-JHbZwBeolP9jSX9g5dVEwMeBr4vMy_sSYd3o-WuE/exec";
       const RESOURCE_FILES = {
-        "Clinic Website Checklist": { label: "Download 5-Section Clinic Website Checklist (PDF)", url: "freebies/clinic-website-checklist.pdf" },
-        "AI Search GEO Guide": { label: "Download AI Search (GEO) Visibility Guide (PDF)", url: "freebies/ai-search-geo-guide.pdf" },
-        "$0 AI Stack Guide": { label: "Download $0 AI Content & Reel Workflow (PDF)", url: "freebies/free-ai-content-stack.pdf" },
-        "Instagram Funnel Checklist": { label: "Download 2026 Instagram Funnel Checklist (PDF)", url: "freebies/instagram-funnel-checklist.pdf" },
+        "Clinic Website Checklist": { label: "5-Section Clinic Website Checklist", url: "freebies/clinic-website-checklist.pdf" },
+        "AI Search GEO Guide": { label: "AI Search (GEO) Visibility Guide", url: "freebies/ai-search-geo-guide.pdf" },
+        "$0 AI Stack Guide": { label: "$0 AI Content & Reel Workflow", url: "freebies/free-ai-content-stack.pdf" },
+        "Instagram Funnel Checklist": { label: "2026 Instagram Funnel Checklist", url: "freebies/instagram-funnel-checklist.pdf" },
       };
       const form = document.getElementById("lead-form");
       const statusEl = document.getElementById("form-status");
+      const errorEl = document.getElementById("field-error");
       const downloadsEl = document.getElementById("instant-downloads");
       const tsInput = document.getElementById("form-ts");
       const submitBtn = form.querySelector('button[type="submit"]');
       const stampForm = () => { tsInput.value = String(Date.now()); };
       stampForm();
 
+      form.addEventListener("focusin", () => { formFocused = true; updateGuide(); });
+      form.addEventListener("focusout", () => { formFocused = false; updateGuide(); });
+
+      const fieldOk = () => {
+        const nameEl = form.elements.name;
+        const emailEl = form.elements.email;
+        [nameEl, emailEl].forEach((el) => el.removeAttribute("aria-invalid"));
+        if (!nameEl.value.trim()) {
+          nameEl.setAttribute("aria-invalid", "true");
+          errorEl.textContent = "Add your name or your clinic's name.";
+          nameEl.focus();
+          return false;
+        }
+        if (!emailEl.validity.valid || !emailEl.value.trim()) {
+          emailEl.setAttribute("aria-invalid", "true");
+          errorEl.textContent = "That email doesn't look right. Check it and try again.";
+          emailEl.focus();
+          return false;
+        }
+        errorEl.textContent = "";
+        return true;
+      };
+
       form.addEventListener("submit", async (e) => {
         e.preventDefault();
-        if (submitBtn.disabled) return;
+        if (submitBtn.disabled || !fieldOk()) return;
         const formData = new FormData(form);
         const requested = (formData.get("requested_resource") || "").toString().trim();
-
-        if (!APPS_SCRIPT_URL) {
-          statusEl.textContent = "Almost ready—deploy apps-script-emailer.gs in your Google Sheet and paste the Web App URL into index.html.";
-          statusEl.className = "form-status status-info";
-          return;
-        }
 
         statusEl.textContent = "Sending...";
         statusEl.className = "form-status";
@@ -453,25 +552,25 @@
           const res = await fetch(APPS_SCRIPT_URL, { method: "POST", body: formData });
           const data = await res.json();
           if (data.success) {
-            statusEl.textContent = "Sent! Check your inbox (or spam/promotions) — or open your guide directly below:";
+            statusEl.textContent = "Done! Check your inbox (or Promotions). You can also open it right now:";
             statusEl.className = "form-status status-ok";
-
             const match = RESOURCE_FILES[requested];
             const items = match ? [match] : Object.values(RESOURCE_FILES);
             downloadsEl.innerHTML = items
-              .map((item) => `<a href="${item.url}" target="_blank" rel="noopener" class="download-pill">${item.label} ↗</a>`)
+              .map((item) => `<a href="${item.url}" target="_blank" rel="noopener" class="download-pill"><svg class="icon"><use href="#i-down" /></svg><span>${item.label}</span></a>`)
               .join("");
             downloadsEl.hidden = false;
-            form.reset();
+            form.elements.name.value = "";
+            form.elements.email.value = "";
           } else if (data.error === "Invalid email") {
-            statusEl.textContent = "That email doesn't look right. Please check it and try again.";
-            statusEl.className = "form-status status-err";
+            errorEl.textContent = "That email doesn't look right. Check it and try again.";
+            statusEl.textContent = "";
           } else {
-            statusEl.textContent = "Something went wrong. Message @scale.with.shashank on Instagram instead.";
+            statusEl.textContent = "Something went wrong on my side. Message me on WhatsApp and I'll send it directly.";
             statusEl.className = "form-status status-err";
           }
         } catch {
-          statusEl.textContent = "Network error. Please try again or DM @scale.with.shashank.";
+          statusEl.textContent = "Couldn't reach the server. Check your connection and try again, or message me on WhatsApp.";
           statusEl.className = "form-status status-err";
         } finally {
           submitBtn.disabled = false;
