@@ -8,13 +8,13 @@
   <meta name="theme-color" content="#121315" />
   <meta property="og:title" content="Shashank Dalvi — Websites & Instagram for Clinics" />
   <meta property="og:description" content="Mobile booking websites and Instagram content systems for doctors and clinics. Free 15-minute audit on WhatsApp." />
-  <meta property="og:image" content="https://shashankd1.github.io/scale-with-shashank/img/tricosmet-desktop.jpg" />
+  <meta property="og:image" content="https://shashankd1.github.io/scale-with-shashank/img/logo-600.jpg" />
   <meta property="og:type" content="website" />
-  <link rel="icon" href="img/shashank-head.jpg" />
+  <link rel="icon" href="img/favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -34,7 +34,7 @@
   <header class="topbar" id="topbar">
     <div class="wrap topbar-inner">
       <a href="#top" class="identity">
-        <img src="img/shashank-head.jpg" alt="" width="36" height="36" />
+        <img src="img/logo-96.jpg" alt="" width="40" height="40" />
         <span>Shashank Dalvi</span>
       </a>
       <nav class="topnav" aria-label="Primary">
@@ -63,13 +63,13 @@
           I'm Shashank. I build mobile booking sites and Instagram content systems for doctors and clinics. One person, both halves, so your Reels and your website finally work together.
         </p>
         <div class="actions enter" style="--d:3">
-          <a id="hero-cta" class="btn btn-primary" data-say="That's the one. 15 minutes, free, on WhatsApp."
+          <a id="hero-cta" class="btn btn-primary" data-say="That's the one. 15 minutes, free, on WhatsApp." data-move="point"
              href="https://wa.me/917757869881?text=Hi%20Shashank%2C%20I%20came%20from%20your%20Instagram%20and%20would%20like%20a%20free%20website%20or%20IG%20audit."
              target="_blank" rel="noopener">
             <svg class="icon"><use href="#i-wa" /></svg>
             <span>Book a free 15-min audit</span>
           </a>
-          <a class="btn btn-ghost" href="#work" data-say="Real clinic, real site. Go have a look.">
+          <a class="btn btn-ghost" href="#work" data-say="Real clinic, real site. Go have a look." data-move="nod">
             <span>See the clinic I built</span>
             <svg class="icon icon-move"><use href="#i-arrow" /></svg>
           </a>
@@ -82,15 +82,20 @@
 
       <div class="hero-visual enter" style="--d:2">
       <div class="hero-stage" id="stage">
+        <svg class="stage-ring" viewBox="0 0 200 200" aria-hidden="true">
+          <defs><path id="ring-path" d="M100,100 m-84,0 a84,84 0 1,1 168,0 a84,84 0 1,1 -168,0" /></defs>
+          <text><textPath href="#ring-path" textLength="527" lengthAdjust="spacing">SCALE WITH SHASHANK &#8226; SCALE WITH SHASHANK &#8226;</textPath></text>
+        </svg>
         <div class="stage-disc" aria-hidden="true"></div>
-        <div class="stage-ring" aria-hidden="true"></div>
+        <img class="stage-fallback" src="img/logo-600.jpg" width="600" height="600" alt="Scale With Shashank logo" />
+        <div class="stage-canvas" id="stage-canvas" tabindex="0" role="img" aria-label="3D Shashank. Drag to spin him, tap or press Enter for a reaction."></div>
         <p class="bubble" id="hero-bubble" aria-live="polite">Hi doc! Let's get your phone ringing.</p>
-        <img class="stage-char" id="stage-char" src="img/shashank-wave.png" width="329" height="455" alt="Illustrated Shashank waving hello" />
+        <p class="stage-hint" aria-hidden="true">Drag to spin &middot; tap me</p>
       </div>
       <ul class="stage-tags" aria-label="What I work on">
-          <li data-say="Booking in one tap. No forms, no login.">Mobile booking sites</li>
-          <li data-say="Reels and carousels that bring DMs, not just views.">Instagram systems</li>
-          <li data-say="So ChatGPT and Google recommend your clinic.">AI search (GEO)</li>
+          <li tabindex="0" data-say="Booking in one tap. No forms, no login." data-move="nod">Mobile booking sites</li>
+          <li tabindex="0" data-say="Reels and carousels that bring DMs, not just views." data-move="wave">Instagram systems</li>
+          <li tabindex="0" data-say="So ChatGPT and Google recommend your clinic." data-move="peek">AI search (GEO)</li>
         </ul>
       </div>
     </section>
@@ -144,6 +149,25 @@
             <a class="btn btn-ghost btn-small" href="https://instagram.com/dr.tricosmet" target="_blank" rel="noopener"><svg class="icon"><use href="#i-ig" /></svg><span>@dr.tricosmet</span></a>
           </li>
         </ol>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section wrap" data-guide="That's me. Say hi on WhatsApp anytime.">
+      <div class="about">
+        <figure class="about-photo">
+          <img src="img/shashank-lake.jpg" width="900" height="1600" alt="Shashank Dalvi leaning on an orange wooden railing by a lake at sunset" loading="lazy" />
+        </figure>
+        <div class="about-copy">
+          <h2>Hi, I'm Shashank.</h2>
+          <p>I'm based in Pune and I build websites and Instagram systems for clinics. No agency layers: you talk to the person who designs, writes and ships everything.</p>
+          <p>I use a code-first stack (Claude, Remotion, FFmpeg and the Meta API) to make Reels and pages fast, then keep what actually brings enquiries.</p>
+          <p>If you're a doctor who'd rather treat patients than fight Instagram, we'll get along.</p>
+          <div class="about-links">
+            <a class="btn btn-primary" href="https://wa.me/917757869881?text=Hi%20Shashank%2C%20I%20came%20from%20your%20website." target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa" /></svg><span>Say hi on WhatsApp</span></a>
+            <a class="btn btn-ghost" href="https://instagram.com/scale.with.shashank" target="_blank" rel="noopener"><svg class="icon"><use href="#i-ig" /></svg><span>@scale.with.shashank</span></a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -221,7 +245,7 @@
 
         <div class="chat" id="chat" aria-label="Example WhatsApp conversation">
           <div class="chat-head">
-            <img src="img/shashank-head.jpg" alt="" width="40" height="40" />
+            <img src="img/logo-96.jpg" alt="" width="40" height="40" />
             <div><strong>Shashank Dalvi</strong><span id="chat-status">online</span></div>
           </div>
           <div class="chat-body">
@@ -330,7 +354,7 @@
 
   <footer class="footer wrap">
     <div class="footer-id">
-      <img src="img/shashank-head.jpg" alt="" width="44" height="44" />
+      <img src="img/logo-96.jpg" alt="" width="44" height="44" />
       <div>
         <strong>Shashank Dalvi</strong>
         <span>Websites &amp; Instagram growth for clinics · Pune</span>
@@ -344,7 +368,7 @@
 
   <!-- Character guide: floating on desktop, bottom bar on phones -->
   <aside class="guide" id="guide" aria-label="Quick contact">
-    <img src="img/shashank-head.jpg" alt="" width="44" height="44" />
+    <img src="img/logo-96.jpg" alt="" width="44" height="44" />
     <p class="guide-text" id="guide-text">Questions? I reply on WhatsApp.</p>
     <a class="btn btn-primary btn-small" href="https://wa.me/917757869881?text=Hi%20Shashank%2C%20I%20came%20from%20your%20website%20and%20would%20like%20a%20free%2015-min%20audit." target="_blank" rel="noopener">
       <svg class="icon"><use href="#i-wa" /></svg><span>Chat</span>
@@ -386,19 +410,37 @@
         el.addEventListener("blur", reset);
       });
 
-      // Hero character: leans gently toward the pointer
-      const stage = document.getElementById("stage");
-      const char = document.getElementById("stage-char");
-      if (finePointer && !reduced) {
-        window.addEventListener("pointermove", (e) => {
-          const r = stage.getBoundingClientRect();
-          const x = (e.clientX - (r.left + r.width / 2)) / window.innerWidth;
-          const y = (e.clientY - (r.top + r.height / 2)) / window.innerHeight;
-          char.style.setProperty("--px", (x * 18).toFixed(1) + "px");
-          char.style.setProperty("--py", (y * 10).toFixed(1) + "px");
-          stage.style.setProperty("--rx", (x * -26).toFixed(1) + "px");
-        }, { passive: true });
-      }
+      // 3D character gestures (character.js exposes window.swsCharacter when WebGL works)
+      const act = (name, ...args) => { const c = window.swsCharacter; if (c && c[name]) c[name](...args); };
+      document.querySelectorAll(".hero [data-move]").forEach((el) => {
+        const move = el.dataset.move;
+        if (move === "point") {
+          el.addEventListener("pointerenter", () => act("point", true));
+          el.addEventListener("focus", () => act("point", true));
+          el.addEventListener("pointerleave", () => act("point", false));
+          el.addEventListener("blur", () => act("point", false));
+        } else {
+          el.addEventListener("pointerenter", () => act(move));
+          el.addEventListener("click", () => act(move));
+          el.addEventListener("keydown", (e) => { if (e.key === "Enter") act(move); });
+        }
+      });
+      const tapLines = [
+        "Hey! Mind the aviators.",
+        "Peeking at your clinic's website...",
+        "15 minutes. That's all I need.",
+        "You found the secret. Now book the audit.",
+        "Spin me again, I dare you.",
+      ];
+      let tapIndex = 0;
+      document.getElementById("stage").addEventListener("sws:tap", () => {
+        clearTimeout(bubbleTimer);
+        say(tapLines[tapIndex++ % tapLines.length]);
+        bubbleTimer = setTimeout(() => say(defaultLine), 2600);
+      });
+      const greet = () => { if (!reduced) setTimeout(() => act("wave"), 700); };
+      if (window.swsCharacter) greet();
+      else window.addEventListener("sws:character-ready", greet, { once: true });
 
       // Phone: scroll progress + hint
       const screen = document.getElementById("phone-screen");
@@ -579,5 +621,6 @@
       });
     })();
   </script>
+  <script type="module" src="character.js?v=1"></script>
 </body>
 </html>
