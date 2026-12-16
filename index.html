@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="styles.css?v=7" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -63,13 +63,13 @@
           I'm Shashank. I build mobile booking sites and Instagram content systems for doctors and clinics. One person, both halves, so your Reels and your website finally work together.
         </p>
         <div class="actions enter" style="--d:3">
-          <a id="hero-cta" class="btn btn-primary" data-say="That's the one. 15 minutes, free, on WhatsApp." data-move="point"
+          <a id="hero-cta" class="btn btn-primary" data-say="That's the one. 15 minutes, free, on WhatsApp." data-pose="point"
              href="https://wa.me/917757869881?text=Hi%20Shashank%2C%20I%20came%20from%20your%20Instagram%20and%20would%20like%20a%20free%20website%20or%20IG%20audit."
              target="_blank" rel="noopener">
             <svg class="icon"><use href="#i-wa" /></svg>
             <span>Book a free 15-min audit</span>
           </a>
-          <a class="btn btn-ghost" href="#work" data-say="Real clinic, real site. Go have a look." data-move="nod">
+          <a class="btn btn-ghost" href="#work" data-say="Real clinic, real site. Go have a look." data-pose="thumbsup">
             <span>See the clinic I built</span>
             <svg class="icon icon-move"><use href="#i-arrow" /></svg>
           </a>
@@ -87,15 +87,26 @@
           <text><textPath href="#ring-path" textLength="527" lengthAdjust="spacing">SCALE WITH SHASHANK &#8226; SCALE WITH SHASHANK &#8226;</textPath></text>
         </svg>
         <div class="stage-disc" aria-hidden="true"></div>
-        <img class="stage-fallback" src="img/logo-600.jpg" width="600" height="600" alt="Scale With Shashank logo" />
-        <div class="stage-canvas" id="stage-canvas" tabindex="0" role="img" aria-label="3D Shashank. Drag to spin him, tap or press Enter for a reaction."></div>
+        <button class="figure" id="figure" type="button" aria-label="Cartoon Shashank. Tap for a reaction.">
+          <span class="figure-tilt"><span class="figure-pop"><span class="figure-breathe">
+              <img data-pose="idle" class="on" src="img/poses/pose-idle.webp" alt="" width="620" height="1100" fetchpriority="high" />
+              <img data-pose="wave" data-src="img/poses/pose-wave.webp" alt="" width="620" height="1100" decoding="async" />
+              <img data-pose="point" data-src="img/poses/pose-point.webp" alt="" width="620" height="1100" decoding="async" />
+              <img data-pose="thumbsup" data-src="img/poses/pose-thumbsup.webp" alt="" width="620" height="1100" decoding="async" />
+              <img data-pose="peek" data-src="img/poses/pose-peek.webp" alt="" width="620" height="1100" decoding="async" />
+              <img data-pose="phone" data-src="img/poses/pose-phone.webp" alt="" width="620" height="1100" decoding="async" />
+              <img data-pose="thinking" data-src="img/poses/pose-thinking.webp" alt="" width="620" height="1100" decoding="async" />
+              <img data-pose="celebrate" data-src="img/poses/pose-celebrate.webp" alt="" width="620" height="1100" decoding="async" />
+              <img data-pose="armscrossed" data-src="img/poses/pose-armscrossed.webp" alt="" width="620" height="1100" decoding="async" />
+          </span></span></span>
+        </button>
         <p class="bubble" id="hero-bubble" aria-live="polite">Hi doc! Let's get your phone ringing.</p>
-        <p class="stage-hint" aria-hidden="true">Drag to spin &middot; tap me</p>
+        <p class="stage-hint" aria-hidden="true">Tap me</p>
       </div>
       <ul class="stage-tags" aria-label="What I work on">
-          <li tabindex="0" data-say="Booking in one tap. No forms, no login." data-move="nod">Mobile booking sites</li>
-          <li tabindex="0" data-say="Reels and carousels that bring DMs, not just views." data-move="wave">Instagram systems</li>
-          <li tabindex="0" data-say="So ChatGPT and Google recommend your clinic." data-move="peek">AI search (GEO)</li>
+          <li tabindex="0" data-say="Booking in one tap. No forms, no login." data-pose="phone">Mobile booking sites</li>
+          <li tabindex="0" data-say="Reels and carousels that bring DMs, not just views." data-pose="celebrate">Instagram systems</li>
+          <li tabindex="0" data-say="So ChatGPT and Google recommend your clinic." data-pose="thinking">AI search (GEO)</li>
         </ul>
       </div>
     </section>
@@ -243,6 +254,8 @@
           </a>
         </div>
 
+        <div class="chat-wrap">
+        <img class="chat-pose" src="img/poses/pose-phone.webp" alt="" width="620" height="1100" loading="lazy" decoding="async" />
         <div class="chat" id="chat" aria-label="Example WhatsApp conversation">
           <div class="chat-head">
             <img src="img/logo-96.jpg" alt="" width="40" height="40" />
@@ -255,6 +268,7 @@
             <p class="msg in">Got it. Does Thursday at 5 work for a quick <span class="nowrap">15-min</span> call?</p>
             <p class="msg typing" aria-hidden="true"><i></i><i></i><i></i></p>
           </div>
+        </div>
         </div>
       </div>
     </section>
@@ -345,7 +359,10 @@
           <p class="form-consent">
             By signing up, you agree to get this guide plus one email a week from Shashank. Your details are used only for this and never shared or sold. Reply "unsubscribe" anytime to be removed.
           </p>
-          <p id="form-status" class="form-status" aria-live="polite"></p>
+          <div class="status-row">
+            <img id="success-pose" class="success-pose" src="img/poses/pose-celebrate.webp" alt="" width="620" height="1100" loading="lazy" hidden />
+            <p id="form-status" class="form-status" aria-live="polite"></p>
+          </div>
           <div id="instant-downloads" class="instant-downloads" hidden></div>
         </form>
       </div>
@@ -410,37 +427,100 @@
         el.addEventListener("blur", reset);
       });
 
-      // 3D character gestures (character.js exposes window.swsCharacter when WebGL works)
-      const act = (name, ...args) => { const c = window.swsCharacter; if (c && c[name]) c[name](...args); };
-      document.querySelectorAll(".hero [data-move]").forEach((el) => {
-        const move = el.dataset.move;
-        if (move === "point") {
-          el.addEventListener("pointerenter", () => act("point", true));
-          el.addEventListener("focus", () => act("point", true));
-          el.addEventListener("pointerleave", () => act("point", false));
-          el.addEventListener("blur", () => act("point", false));
+      // Character: pose set (Pixar-style renders), swapped on hover, tap and idle
+      const stage = document.getElementById("stage");
+      const figure = document.getElementById("figure");
+      const poses = {};
+      figure.querySelectorAll("img[data-pose]").forEach((img) => { poses[img.dataset.pose] = img; });
+      const loadPose = (img) => {
+        if (!img.getAttribute("src") && img.dataset.src) img.src = img.dataset.src;
+        return img.decode ? img.decode().catch(() => {}) : Promise.resolve();
+      };
+      let current = "idle", backTimer, swapId = 0, lastAct = Date.now();
+      const setPose = (name, hold) => {
+        const img = poses[name];
+        if (!img) return;
+        clearTimeout(backTimer);
+        lastAct = Date.now();
+        const id = ++swapId;
+        loadPose(img).then(() => {
+          if (id !== swapId) return;
+          if (name !== current) {
+            poses[current].classList.remove("on");
+            img.classList.add("on");
+            current = name;
+            if (!reduced) { figure.classList.remove("bounce"); void figure.offsetWidth; figure.classList.add("bounce"); }
+          }
+          if (hold) backTimer = setTimeout(() => setPose("idle"), hold);
+        });
+      };
+      // Fetch the other poses once the page has loaded
+      const warm = () => Object.values(poses).forEach(loadPose);
+      if (document.readyState === "complete") setTimeout(warm, 300);
+      else window.addEventListener("load", () => setTimeout(warm, 300), { once: true });
+
+      document.querySelectorAll(".hero [data-pose]:not(img)").forEach((el) => {
+        const pose = el.dataset.pose;
+        if (pose === "point") {
+          const on = () => setPose("point");
+          const off = () => setPose("idle");
+          el.addEventListener("pointerenter", on);
+          el.addEventListener("focus", on);
+          el.addEventListener("pointerleave", off);
+          el.addEventListener("blur", off);
         } else {
-          el.addEventListener("pointerenter", () => act(move));
-          el.addEventListener("click", () => act(move));
-          el.addEventListener("keydown", (e) => { if (e.key === "Enter") act(move); });
+          const go = () => setPose(pose, 2400);
+          el.addEventListener("pointerenter", go);
+          el.addEventListener("focus", go);
+          el.addEventListener("click", go);
         }
       });
-      const tapLines = [
-        "Hey! Mind the aviators.",
-        "Peeking at your clinic's website...",
-        "15 minutes. That's all I need.",
-        "You found the secret. Now book the audit.",
-        "Spin me again, I dare you.",
+
+      const taps = [
+        ["peek", "Hey! Mind the aviators."],
+        ["celebrate", "15 minutes. That's all I need."],
+        ["thumbsup", "Your clinic's website? Let's make it work."],
+        ["wave", "You found the secret. Now book the audit."],
       ];
       let tapIndex = 0;
-      document.getElementById("stage").addEventListener("sws:tap", () => {
+      figure.addEventListener("click", () => {
+        const [pose, line] = taps[tapIndex++ % taps.length];
+        setPose(pose, 2600);
         clearTimeout(bubbleTimer);
-        say(tapLines[tapIndex++ % tapLines.length]);
+        say(line);
         bubbleTimer = setTimeout(() => say(defaultLine), 2600);
       });
-      const greet = () => { if (!reduced) setTimeout(() => act("wave"), 700); };
-      if (window.swsCharacter) greet();
-      else window.addEventListener("sws:character-ready", greet, { once: true });
+
+      // Wave hello, then the odd idle pose while nobody is interacting
+      setTimeout(() => setPose("wave", 2400), reduced ? 0 : 600);
+      let stageVisible = true;
+      if ("IntersectionObserver" in window) {
+        new IntersectionObserver(([e]) => { stageVisible = e.isIntersecting; }).observe(stage);
+      }
+      if (!reduced) {
+        const ambient = ["armscrossed", "thinking", "thumbsup"];
+        let ambientIndex = 0;
+        setInterval(() => {
+          if (!stageVisible || document.hidden || current !== "idle" || Date.now() - lastAct < 9000) return;
+          setPose(ambient[ambientIndex++ % ambient.length], 2600);
+        }, 1000);
+
+        // Gentle 3D tilt toward the pointer, ring and disc drift the other way
+        let tx = 0, ty = 0, cx = 0, cy = 0, raf = 0;
+        const tick = () => {
+          cx += (tx - cx) * 0.12; cy += (ty - cy) * 0.12;
+          stage.style.setProperty("--px", cx.toFixed(3));
+          stage.style.setProperty("--py", cy.toFixed(3));
+          raf = Math.abs(tx - cx) + Math.abs(ty - cy) > 0.002 ? requestAnimationFrame(tick) : 0;
+        };
+        window.addEventListener("pointermove", (e) => {
+          if (e.pointerType === "touch" || !stageVisible) return;
+          const r = stage.getBoundingClientRect();
+          tx = Math.max(-1, Math.min(1, (e.clientX - (r.left + r.width / 2)) / (window.innerWidth / 2)));
+          ty = Math.max(-1, Math.min(1, (e.clientY - (r.top + r.height / 2)) / (window.innerHeight / 2)));
+          if (!raf) raf = requestAnimationFrame(tick);
+        }, { passive: true });
+      }
 
       // Phone: scroll progress + hint
       const screen = document.getElementById("phone-screen");
@@ -586,6 +666,7 @@
 
         statusEl.textContent = "Sending...";
         statusEl.className = "form-status";
+        document.getElementById("success-pose").hidden = true;
         downloadsEl.hidden = true;
         downloadsEl.innerHTML = "";
         submitBtn.disabled = true;
@@ -596,6 +677,7 @@
           if (data.success) {
             statusEl.textContent = "Done! Check your inbox (or Promotions). You can also open it right now:";
             statusEl.className = "form-status status-ok";
+            document.getElementById("success-pose").hidden = false;
             const match = RESOURCE_FILES[requested];
             const items = match ? [match] : Object.values(RESOURCE_FILES);
             downloadsEl.innerHTML = items
@@ -621,6 +703,5 @@
       });
     })();
   </script>
-  <script type="module" src="character.js?v=1"></script>
 </body>
 </html>
